@@ -1,0 +1,5 @@
+{
+  "name": "Extractor de Nóminas IA",
+  "description": "Herramienta inteligente para extraer y consolidar totales de nóminas administrativas y docentes desde archivos Excel o imágenes.",
+  "requestFramePermissions": []
+}
